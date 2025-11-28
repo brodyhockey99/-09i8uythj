@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>TikTok Booster</title>
+  <meta charset="UTF-8">
+  <style>
+    body { background:#111; color:white; font-family:Arial; text-align:center; padding:20px; }
+    select, input { padding:10px; width:80%; max-width:300px; margin:10px; border-radius:6px; }
+    button { padding:10px 20px; background:#0af; border:none; border-radius:6px; cursor:pointer; font-size:16px; }
+    #log { margin-top:20px; padding:10px; background:#222; height:250px; overflow-y:auto; width:90%; margin-inline:auto; }
+  </style>
+</head>
+<body>
+  <h1>TikTok Booster (Frontend Only)</h1>
+  <p>This version runs directly in the browser.</p>
+
+  <select id="serviceList"></select><br>
+  <input id="videoLink" placeholder="Enter TikTok link"><br>
+  <button onclick="startBoost()">Start</button>
+
+  <div id="log"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
